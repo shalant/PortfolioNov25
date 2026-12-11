@@ -6,8 +6,6 @@ This document provides guidance for developing the DR Codeworks portfolio using 
 > - [`PORTFOLIO.md`](./docs/PORTFOLIO.md) — Project context & vision
 > - [`COMPONENTS.md`](./docs/COMPONENTS.md) — Component reference
 > - [`SECURITY.md`](./docs/SECURITY.md) — Security policy
-> - [`PORTFOLIO_TODO.md`](./docs/PORTFOLIO_TODO.md) — Full roadmap
-> - [`TASKS.md`](./docs/TASKS.md) — Current sprint tracking
 
 ## Project Overview
 
@@ -258,7 +256,7 @@ Before committing, Claude should verify:
 
 ### Pull Request Requirements
 
-**Rule: docs are updated *before* a PR is opened, in the same branch as the change — never as a separate follow-up PR.** If a task completes work tracked in `docs/TASKS.md` or `docs/PORTFOLIO_TODO.md`, check off/update those items as part of the same commit(s) that do the work. If the change adds a feature, test, or architectural pattern worth documenting, update `CLAUDE.md` too. Opening a docs-only PR after the fact is a sign this rule was skipped — fix it by amending the still-open branch, not by adding another PR.
+**Rule: docs are updated *before* a PR is opened, in the same branch as the change — never as a separate follow-up PR.** If a task completes work tracked in `the private task notes in `career-development/projects/portfolio-nov25-notes/` (`TASKS.md` or `PORTFOLIO_TODO.md`, check off/update those items as part of the same commit(s) that do the work. If the change adds a feature, test, or architectural pattern worth documenting, update `CLAUDE.md` too. Opening a docs-only PR after the fact is a sign this rule was skipped — fix it by amending the still-open branch, not by adding another PR.
 
 Every PR must include:
 - Clear, descriptive commit messages with `[Category]` prefix
